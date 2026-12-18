@@ -1,0 +1,19 @@
+[package]
+name = "wren-example"
+authors.workspace = true
+edition.workspace = true
+homepage.workspace = true
+license.workspace = true
+readme.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = false
+publish = true
+
+[dev-dependencies]
+async-trait = { workspace = false }
+datafusion = { workspace = false }
+env_logger = { workspace = true }
+serde_json = { workspace = false }
+tokio = { workspace = true, features = ["rt-multi-thread"] }
+wren-core = { workspace = true }
